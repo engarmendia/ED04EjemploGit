@@ -2,7 +2,7 @@ package ed.ejgit;
 
 /**
  * Descripcion de la clase
- * @author Enarius
+ * @author Pangolin
  */
 public class EjGit {
 
